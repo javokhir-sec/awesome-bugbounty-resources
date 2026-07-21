@@ -164,6 +164,7 @@
 | [Osmedeus](https://github.com/j3ssie/osmedeus) | Automated workflow engine | 5k+ |
 | [Sn1per](https://github.com/1N3/Sn1per) | Auto pentest framework | 8k+ |
 | [reNgine](https://github.com/yogeshojha/rengine) | Web recon suite | 7k+ |
+| [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | Autonomous AI web and API pentest platform and MCP host with per-technology offensive sub-agents | 700+ |
 | [LazyRecon](https://github.com/nahamsec/lazyrecon) | Easy recon script | 2k+ |
 
 ### 🎁 My Automation Scripts *(included in this repo)*
