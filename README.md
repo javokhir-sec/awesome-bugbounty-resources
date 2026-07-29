@@ -230,9 +230,14 @@
 
 ## 💻 My Tools & Scripts
 
-### 🔬 Vulnerability PoCs
-- [dagd](https://github.com/javokhir-sec/dagd) — SSRF PoC + fix PR
-- [tools-lab](https://github.com/javokhir-sec/tools-lab) — Security testing lab
+### 🔬 Security Projects
+| Repo | Description |
+|------|-------------|
+| [tools-lab](https://github.com/javokhir-sec/tools-lab) | 🧪 Security testing lab — recon pipeline, SQLi scanner, SSRF prober, payload generators |
+| [CVE-PoC-Hub](https://github.com/javokhir-sec/CVE-PoC-Hub) | 🔬 Curated PoC exploits for real CVEs — 1 Published, 7 Active |
+| [PromptFuzzer](https://github.com/javokhir-sec/PromptFuzzer) | 🤖 AI prompt injection testing toolkit |
+| [AI-BugHunter](https://github.com/javokhir-sec/AI-BugHunter) | 🤖 AI-powered vulnerability scanner |
+| [BugBounty-CLI](https://github.com/javokhir-sec/BugBounty-CLI) | 💻 CLI toolkit for bug bounty automation |
 
 ### 🎁 Included in This Repo
 - **`wordlists/`** — Custom fuzzing wordlists
